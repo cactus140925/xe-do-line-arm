@@ -1,0 +1,26 @@
+== skiptest (stub)
+ok  : RSLRLLRLSE: chi buoc 8 di lai duong cu
+ok  : mac dinh TAT (nhu 6.29)
+ok  : HELLO co skipRun / skipSteps
+      HELLO dai 894 byte (bo dem 1024)
+ok  : HELLO < 1000 byte
+ok  : @SKIP 1: bat + luu Flash
+ok  : @SKIP 2: tu choi
+ok  : khoi dong lai: doc lai tu Flash
+ok  : chi bo kiem o buoc 8
+ok  : khong o che do lo trinh (policy != 4): khong bo
+ok  : xe dung: khong bo
+ok  : tat: khong bo buoc nao
+TAT CA OK
+
+== hometrim29 (stub)
+ok  : khong dung rac: dung muc bu chang cuoi (-5), nhu 6.26
+ok  : co dung rac: dung muc bu ca luot = -5 (bo 1 s sau khi chay lai)
+      (6.26 se dung muc bu chang cuoi = +3.00, sai dau so voi -5)
+ok  : doi chung: muc bu chang cuoi bi keo sai dau (vi sao 6.26 lui lech)
+ok  : cham qua vat tren chang cuoi: dung muc bu ca luot
+ok  : it mau ca luot (< 2 s): van dung muc bu chang cuoi nhu 6.26
+ok  : bam RUN: xoa mau luot truoc
+TAT CA OK
+
+== toan bo stub (cong tac tat): giong het 6.25/6.29

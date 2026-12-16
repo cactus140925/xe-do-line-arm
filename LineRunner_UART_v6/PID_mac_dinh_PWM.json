@@ -1,0 +1,15 @@
+{
+  "schema": 6,
+  "units": "PWM",
+  "kp": 26,
+  "ki": 0.15,
+  "kd": 2.8,
+  "base": 88,
+  "maximum": 255,
+  "leftAtT": 1,
+  "probe": 60,
+  "turn": 70,
+  "junctionPolicy": 4,
+  "arcMs": 400,
+  "finishMs": 450
+}
